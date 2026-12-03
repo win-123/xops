@@ -6,7 +6,7 @@ require (
 	github.com/charmbracelet/bubbles v1.0.0
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/huh v1.0.0
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/charmbracelet/x/conpty v0.2.0
 	github.com/chzyer/readline v1.5.1
 	github.com/erikgeiser/coninput v0.0.0-20211004153227-1c3628e74d0f
